@@ -1,0 +1,16 @@
+# Build outputs
+[Bb]in/
+[Oo]bj/
+
+# IDE and user-specific files
+.vs/
+*.user
+*.suo
+
+# Test and coverage output
+TestResults/
+coverage/
+
+# Local configuration and logs
+appsettings.Development.local.json
+*.log
