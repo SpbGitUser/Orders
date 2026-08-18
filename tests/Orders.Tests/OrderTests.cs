@@ -1,4 +1,5 @@
-using Orders.Api.Models;
+using Orders.Api.Data.Entities;
+using Orders.Api.Enums;
 using Xunit;
 
 namespace Orders.Tests;

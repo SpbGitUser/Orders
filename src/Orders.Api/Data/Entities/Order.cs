@@ -1,4 +1,6 @@
-namespace Orders.Api.Models;
+using Orders.Api.Enums;
+
+namespace Orders.Api.Data.Entities;
 
 public sealed class Order
 {
@@ -7,12 +9,4 @@ public sealed class Order
     public decimal Amount { get; set; }
     public OrderStatus Status { get; set; }
     public DateTimeOffset CreatedAt { get; set; }
-}
-
-public enum OrderStatus
-{
-    Created,
-    Processing,
-    Completed,
-    Cancelled
 }

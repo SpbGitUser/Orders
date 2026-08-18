@@ -1,5 +1,5 @@
 using Microsoft.EntityFrameworkCore;
-using Orders.Api.Models;
+using Orders.Api.Data.Entities;
 
 namespace Orders.Api.Data;
 
