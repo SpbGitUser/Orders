@@ -4,3 +4,8 @@ GET {{Practice.Api_HostAddress}}/weatherforecast/
 Accept: application/json
 
 ###
+
+GET {{Practice.Api_HostAddress}}/api/layer1/isolation
+Accept: application/json
+
+###
