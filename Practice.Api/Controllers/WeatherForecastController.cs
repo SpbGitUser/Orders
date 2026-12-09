@@ -16,7 +16,7 @@ namespace Practice.Api.Controllers
         }
 
         [HttpGet]
-        public async Task<IEnumerable<WeatherForecast>> Get()
+        public async Task<WeatherForecast> Get()
         {
             return await _weatherForecastService.GetAsync();
         }
